@@ -1,0 +1,32 @@
+p,h1,h2{
+    text-align: center;
+}
+body{
+    background-image: url(/images/coffe-cup.jpg);
+    font-family: sans-serif;
+}
+.menu{
+    width: 80%;
+    margin: 0 auto;
+    color: black;
+    background-color: white;
+    padding: 20px;
+    color: rgb(31, 0, 0);
+    max-width: 500px;
+}
+.item{
+    display: inline-block;
+}
+.flavor{
+    text-align: left;
+    width: 48%;
+}
+.price{
+    text-align: right;
+    width: 80%;
+}
+hr{
+    height: 3px;
+    background-color: brown;
+    border-color: brown;
+}
